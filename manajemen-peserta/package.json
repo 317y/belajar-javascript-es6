@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/package",
+  "name": "manajemen-peserta",
+  "version": "1.0.0",
+  "description": "Training Management System For",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "node test/test.js"
+  },
+  "keywords": ["es6", "lms"],
+  "author": "Edy",
+  "license": "MIT",
+  "type": "module",
+  "directories": { "test": "test" }
+}
